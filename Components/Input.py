@@ -44,7 +44,6 @@ class Input:
         for i in range(len(self.word)):
             x = i * 55 + self.spacing
             
-            
             if self.images_paths:
                 image_above = pygame.image.load(random.choice(self.images_paths)).convert_alpha()
                 image_above = pygame.transform.scale(image_above, (40, 40))
