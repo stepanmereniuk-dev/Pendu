@@ -60,7 +60,7 @@ def print_HqngMan(lifes):
         +---+
         |   |
         0   |
-            |
+       /|\  |
             |
             |
         =========
@@ -70,15 +70,11 @@ def print_HqngMan(lifes):
         +---+
         |   |
         0   |
-            |
-            |
+       /|\  |
+       / \  |
             |
         =========
                   """)
-                
-                
-    
-    
     pass
 
 def check_inputs(word_to_find:str, char:str,encripted_of_letters, life:int )->bool:
