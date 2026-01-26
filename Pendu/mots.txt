@@ -1,0 +1,16 @@
+python
+ordinateur
+clavier
+souris
+ecran
+programme
+variable
+fonction
+boucle
+liste
+dictionnaire
+fichier
+terminal
+internet
+reseau
+art
